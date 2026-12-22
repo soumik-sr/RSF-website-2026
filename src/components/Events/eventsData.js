@@ -7,11 +7,11 @@ const events = [
     link: "https://www.instagram.com/p/DfH2S58ImqQ/?lqvp=bWFxcDg3NHM1aWp0"
   },
   {
-    title: "",
+    title: "Interactive Session with Prof. Donna Strickland",
     subtitle: "",
-    date: "",
-    image: "/eventsec4.jpeg",
-    link: "https://www.instagram.com/p/DSY2M4yku70/?hl=en&img_index=1"
+    date: "1st December 2026",
+    image: "/event3.jpeg",
+    link: "https://www.instagram.com/p/DgWe9eSodIQ/?hvrq=MTBvYTdxbHJhY2Nvdg=="
   },
   {
     title: "BTP Bytes",
