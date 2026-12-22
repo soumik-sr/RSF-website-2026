@@ -1,24 +1,10 @@
 const events = [
   {
-    title: "",
-    subtitle: "",
-    date: "",
-    image: "/eventsec7.jpg",
-    link: "https://www.instagram.com/p/DRmxKaSkkG_/?hl=en"
-  },
-  {
-    title: "",
-    subtitle: "",
-    date: "",
-    image: "/eventsec2.jpg",
-    link: "https://www.instagram.com/p/DRSHmWOkv92/?hl=en&img_index=1"
-  },
-  {
-    title: "",
-    subtitle: "",
-    date: "",
-    image: "/eventsec3.jpg",
-    link: "https://www.instagram.com/rsf_iitdelhi/?hl=en"
+    title: "Scholarly echoes",
+    subtitle: "From campus dreams to corporate leadership. Real stories, real advice, and a blueprint for what's next.",
+    date: "2 November 2026",
+    image: "/scholarly echoes poster.png",
+    link: "https://www.instagram.com/p/DfH2S58ImqQ/?lqvp=bWFxcDg3NHM1aWp0"
   },
   {
     title: "",
