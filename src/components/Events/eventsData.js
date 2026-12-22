@@ -18,15 +18,6 @@ const events = [
     subtitle: "",
     date: "31 October 2026",
     image: "/BTP bytes poster.png",
-    images: [
-    "/BTP Bytes 1.jpg",
-    "/BTP Bytes 2.jpg",
-    "/BTP Bytes 3.jpg",
-    "/BTP Bytes 4.jpg",
-    "/BTP Bytes 5.jpg",
-    "/BTP Bytes 6.jpg",
-    "/BTP Bytes 7.jpg",
-  ],
     link: "https://www.instagram.com/p/De3f97HIDOi/?jplx=MXJqcGtwc3FydWtveg=="
   }
 ];
