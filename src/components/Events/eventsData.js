@@ -26,7 +26,7 @@ const events = [
       "/IMG_20261031_150832.jpg",
       "/IMG_20261031_152426.jpg",
       "/IMG_20261031_152812.jpg"
-    ] 
+    ], 
     link: "https://www.instagram.com/p/De3f97HIDOi/?jplx=MXJqcGtwc3FydWtveg=="
   }
 ];
