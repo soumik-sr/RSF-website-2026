@@ -18,6 +18,15 @@ const events = [
     subtitle: "",
     date: "31 October 2026",
     image: "/BTP bytes poster.png",
+    images: [
+      "/IMG_20261031_142510.jpg",
+      "/IMG_20261031_142831.jpg",
+      "/IMG_20261031_144815.jpg",
+      "/IMG_20261031_150246.jpg",
+      "/IMG_20261031_150832.jpg",
+      "/IMG_20261031_152426.jpg",
+      "/IMG_20261031_152812.jpg"
+    ] 
     link: "https://www.instagram.com/p/De3f97HIDOi/?jplx=MXJqcGtwc3FydWtveg=="
   }
 ];
