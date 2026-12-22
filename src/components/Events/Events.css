@@ -327,3 +327,91 @@
   }
 }
 
+/* ===============================
+   Desktop Gallery Improvements
+   =============================== */
+
+@media (min-width: 769px) {
+  .gallery-modal {
+    padding: 35px;
+    backdrop-filter: blur(10px);
+  }
+
+  .gallery-content {
+    width: min(1100px, 95vw);
+    max-width: 1100px;
+    max-height: 90vh;
+    padding: 30px 40px;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #0b1e35, #020b18);
+    box-shadow: 0 25px 90px rgba(0, 0, 0, 0.65);
+  }
+
+  .gallery-content h2 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    letter-spacing: 0.5px;
+  }
+
+  .gallery-main {
+    gap: 25px;
+    min-height: 480px;
+  }
+
+  .gallery-main img {
+    width: 100%;
+    max-width: 800px;
+    height: min(58vh, 560px);
+    object-fit: contain;
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 12px;
+  }
+
+  .gallery-arrow {
+    width: 48px;
+    height: 48px;
+    font-size: 30px;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+
+  .gallery-arrow:hover {
+    background: rgba(79, 209, 197, 0.4);
+    transform: scale(1.1);
+  }
+
+  .gallery-counter {
+    font-size: 0.95rem;
+    margin: 15px 0;
+  }
+
+  .gallery-thumbnails {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    gap: 14px;
+    padding: 12px 5px;
+    max-width: 850px;
+    margin: 10px auto 0;
+    scrollbar-width: thin;
+    scrollbar-color: #4fd1c5 #10243a;
+  }
+
+  .gallery-thumbnails img {
+    flex: 0 0 105px;
+    width: 105px;
+    height: 75px;
+    border-radius: 9px;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+
+  .gallery-thumbnails img:hover {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+
+  .gallery-close {
+    top: 15px;
+    right: 22px;
+  }
+}
+
