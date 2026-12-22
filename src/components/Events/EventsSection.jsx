@@ -16,11 +16,14 @@ export default function EventsSection() {
   const prev = () =>
     setIndex((prev) => (prev - 1 + events.length) % events.length);
 
-  // Auto slide
+  // Auto slide (pause when gallery is open)
   useEffect(() => {
+    if (selectedEvent) return;
+
     timeoutRef.current = setTimeout(next, 4000);
+
     return () => clearTimeout(timeoutRef.current);
-  }, [index]);
+  }, [index, selectedEvent]);
 
   // Gallery keyboard controls
   useEffect(() => {
@@ -143,7 +146,9 @@ export default function EventsSection() {
               ×
             </button>
 
-            <h2>BTP Bytes - Photo Gallery</h2>
+            <h2>
+              {selectedEvent.title || "Event Photo Gallery"}
+            </h2>
 
             <div className="gallery-main">
               <button
@@ -155,7 +160,7 @@ export default function EventsSection() {
 
               <img
                 src={selectedEvent.images[selectedImageIndex]}
-                alt={`BTP Bytes photo ${selectedImageIndex + 1}`}
+                alt={`${selectedEvent.title || "Event"} photo ${selectedImageIndex + 1}`}
               />
 
               <button
@@ -175,7 +180,7 @@ export default function EventsSection() {
                 <img
                   key={image}
                   src={image}
-                  alt={`BTP Bytes thumbnail ${i + 1}`}
+                  alt={`${selectedEvent.title || "Event"} thumbnail ${i + 1}`}
                   className={i === selectedImageIndex ? "selected" : ""}
                   onClick={() => setSelectedImageIndex(i)}
                 />
