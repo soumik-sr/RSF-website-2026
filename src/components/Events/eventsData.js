@@ -7,17 +7,17 @@ const events = [
     link: "https://www.instagram.com/p/DfH2S58ImqQ/?lqvp=bWFxcDg3NHM1aWp0"
   },
   {
-    title: "",
+    title: "Interactive session with Prof. Donna",
     subtitle: "",
     date: "1st December 2026",
     image: "/event3.jpeg",
     images: [
-      "public/PXL_20261201_120350081.MP.jpg",
-      "public/PXL_20261201_120853029.MP.jpg",
-      "public/PXL_20261201_121617289.jpg",
-      "public/PXL_20261201_122650974.TS-000.jpg",
-      "public/PXL_20261201_123031270.jpg",
-      "public/PXL_20261201_123129396.jpg"
+      "/PXL_20261201_120350081.MP.jpg",
+      "/PXL_20261201_120853029.MP.jpg",
+      "/PXL_20261201_121617289.jpg",
+      "/PXL_20261201_122650974.TS-000.jpg",
+      "/PXL_20261201_123031270.jpg",
+      "/PXL_20261201_123129396.jpg"
     ], 
     link: "https://www.instagram.com/p/DgWe9eSodIQ/?hvrq=MTBvYTdxbHJhY2Nvdg=="
   },
